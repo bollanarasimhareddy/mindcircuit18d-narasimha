@@ -105,7 +105,7 @@ h1 {
 
 <div class="fire"></div>
 
-<h1>cicd pipeline </h1>
+<h1>cicd pipeline with scm git</h1>
 
 <div class="subtitle">
     AUTOMATE • DEPLOY • INNOVATE

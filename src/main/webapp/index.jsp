@@ -105,7 +105,7 @@ h1 {
 
 <div class="fire"></div>
 
-<h1>git gub hook practice</h1>
+<h1>git gub hook practice root</h1>
 
 <div class="subtitle">
     AUTOMATE • DEPLOY • INNOVATE

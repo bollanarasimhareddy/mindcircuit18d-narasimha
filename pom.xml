@@ -4,8 +4,8 @@
     <modelVersion>4.0.0</modelVersion>
 
     <groupId>com.example</groupId>
-    <artifactId>devops</artifactId>
-    <version>25.2.0</version>
+    <artifactId>devops-vc</artifactId>
+    <version>26.2.0</version>
     <packaging>war</packaging>
 
 	<properties>
